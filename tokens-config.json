@@ -480,6 +480,18 @@
         "name": "Private Soda (Mock)",
         "symbol": "pSODA",
         "default": true
+      },
+      "0x4ed6d719d16c157f90331dd438f70c9119056876": {
+        "iconUrl": "/usdc-icon.svg",
+        "name": "Test USDC",
+        "symbol": "TUSDC",
+        "coingeckoId": "usd-coin"
+      },
+      "0x651dde8902e869abf8b75ee268ab8101134a2687": {
+        "iconUrl": "/usdc-icon.svg",
+        "name": "Confidential Test USDC",
+        "symbol": "cTUSDC",
+        "default": true
       }
     },
     "50505070": {
