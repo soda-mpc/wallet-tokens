@@ -492,6 +492,18 @@
         "name": "Confidential Test USDC",
         "symbol": "cTUSDC",
         "default": true
+      },
+      "0x01597442f4f110fd74235ba0bc69c9f664ab8c1c": {
+        "iconUrl": "/wbtc-icon.svg",
+        "name": "Test WBTC",
+        "symbol": "TWBTC",
+        "coingeckoId": "wrapped-bitcoin"
+      },
+      "0x9c2871875e46b43226f6bbbf294e822b72676c19": {
+        "iconUrl": "/wbtc-icon.svg",
+        "name": "Confidential Test WBTC",
+        "symbol": "cTWBTC",
+        "default": true
       }
     },
     "50505070": {
