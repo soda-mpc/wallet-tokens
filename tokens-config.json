@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-18T00:00:00Z",
+  "lastUpdated": "2026-12-09T00:00:00Z",
   "tokenIcons": {
     "1": {
       "0x48488bf61dc34f848546c698b10d5954334db70e": {
@@ -418,8 +418,7 @@
       "0x0258a68eb99c18731767716a622ce8bfa4258af1": {
         "iconUrl": "/usdc-icon.svg",
         "name": "Private USD Coin (Mock)",
-        "symbol": "pUSDC",
-        "default": true
+        "symbol": "pUSDC"
       },
       "0x7f12c47209c4918f31a0408fb805d5660e42581d": {
         "iconUrl": "/usdt-icon.svg",
@@ -430,8 +429,7 @@
       "0x8e31febe6ecf03989e68a1aac27f5647509f23ae": {
         "iconUrl": "/usdt-icon.svg",
         "name": "Private Tether USD (Mock)",
-        "symbol": "pUSDT",
-        "default": true
+        "symbol": "pUSDT"
       },
       "0x4174790d8e6d09b72709165d411ee930cb415d5e": {
         "iconUrl": "/weth-icon.svg",
@@ -442,8 +440,7 @@
       "0xa99219e6c839b1ba86d091666729a7caabb8cb9b": {
         "iconUrl": "/weth-icon.svg",
         "name": "Private Wrapped Ether (Mock)",
-        "symbol": "pWETH",
-        "default": true
+        "symbol": "pWETH"
       },
       "0x14e9c435ac1cb53f478f2a62247fce68a5addbbb": {
         "iconUrl": "/wbtc-icon.svg",
@@ -454,8 +451,7 @@
       "0x1fb1c44b502d65081da315a73ebce4824ed117c7": {
         "iconUrl": "/wbtc-icon.svg",
         "name": "Private Wrapped BTC (Mock)",
-        "symbol": "pWBTC",
-        "default": true
+        "symbol": "pWBTC"
       },
       "0x0c173716e558690867d43a04d964ef501cea587e": {
         "iconUrl": "/tgbp-icon.svg",
@@ -466,8 +462,7 @@
       "0xbafc9e6efff69b2f9b9c823f8ba45d2158b1e66d": {
         "iconUrl": "/tgbp-icon.svg",
         "name": "Private Tokenised GBP (Mock)",
-        "symbol": "ptGBP",
-        "default": true
+        "symbol": "ptGBP"
       },
       "0x53be0b1e3a37fc513fe44f59c34fb19273b63409": {
         "iconUrl": "/logo_soda.png",
@@ -478,8 +473,7 @@
       "0xeb8f696801383d8bd43048dd4a8b342273659193": {
         "iconUrl": "/logo_soda.png",
         "name": "Private Soda (Mock)",
-        "symbol": "pSODA",
-        "default": true
+        "symbol": "pSODA"
       },
       "0x4ed6d719d16c157f90331dd438f70c9119056876": {
         "iconUrl": "/usdc-icon.svg",
@@ -490,8 +484,7 @@
       "0x651dde8902e869abf8b75ee268ab8101134a2687": {
         "iconUrl": "/usdc-icon.svg",
         "name": "Confidential Test USDC",
-        "symbol": "cTUSDC",
-        "default": true
+        "symbol": "cTUSDC"
       },
       "0x01597442f4f110fd74235ba0bc69c9f664ab8c1c": {
         "iconUrl": "/wbtc-icon.svg",
@@ -502,7 +495,48 @@
       "0x9c2871875e46b43226f6bbbf294e822b72676c19": {
         "iconUrl": "/wbtc-icon.svg",
         "name": "Confidential Test WBTC",
-        "symbol": "cTWBTC",
+        "symbol": "cTWBTC"
+      },
+      "0x980b62da83eff3d4576c647993b0c1d7faf17c73": {
+        "iconUrl": "/weth-icon.svg",
+        "name": "Wrapped Ether",
+        "symbol": "WETH",
+        "coingeckoId": "weth"
+      },
+      "0x164bd55fed70d2eb397c31300e2d7075a130402e": {
+        "iconUrl": "/usdc-icon.svg",
+        "name": "Confidential USD Coin (Mock)",
+        "symbol": "cUSDC",
+        "default": true
+      },
+      "0x26c8b2a236525e72a7acd15b62a0b5d05ca537e2": {
+        "iconUrl": "/usdt-icon.svg",
+        "name": "Confidential Tether USD (Mock)",
+        "symbol": "cUSDT",
+        "default": true
+      },
+      "0x44bf712a7c1715f09777ab2a938f21c93a1b1630": {
+        "iconUrl": "/weth-icon.svg",
+        "name": "Confidential Wrapped Ether",
+        "symbol": "cWETH",
+        "default": true
+      },
+      "0x79818b6d81e21b54e6ef111b12e784155bb79f2f": {
+        "iconUrl": "/wbtc-icon.svg",
+        "name": "Confidential Wrapped BTC (Mock)",
+        "symbol": "cWBTC",
+        "default": true
+      },
+      "0x4f69f755a1112f0be8c9bfdfabbebe9f632cea44": {
+        "iconUrl": "/tgbp-icon.svg",
+        "name": "Confidential Tokenised GBP (Mock)",
+        "symbol": "ctGBP",
+        "default": true
+      },
+      "0xd6eef3e488b73aca333a867cb36065e65bbd4886": {
+        "iconUrl": "/logo_soda.png",
+        "name": "Confidential Soda (Mock)",
+        "symbol": "cSODA",
         "default": true
       }
     },
