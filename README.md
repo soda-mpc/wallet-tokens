@@ -21,3 +21,6 @@ Entries live under `tokenIcons.<chainId>.<token address>`:
 - `default`: set `true` on a private (pERC20) token to show it on the wallet dashboard.
   Mainnet and testnet wallets read this same file, and each checks only its own chains:
   once any of its chains has a `default` token, that wallet shows only `default` tokens.
+- `gasless`: set `true` on a private (ERC-7984) token to have the wallet's relayer pay the gas of its calls
+  (gasless transfers, note pool deposits and spends, unwrap claims). The relayer pays for no other token, so
+  setting it is a decision to fund that token's transactions; removing it stops the funding within minutes.
