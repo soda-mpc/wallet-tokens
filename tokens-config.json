@@ -249,43 +249,50 @@
       "0xe81b5db42c552d9a0330ef591abe3d6d63f47df6": {
         "iconUrl": "/usdc-icon.svg",
         "name": "Confidential Test USDC",
-        "symbol": "cTUSDC"
+        "symbol": "cTUSDC",
+        "gasless": true
       },
       "0xe59348ff6ebc4099e17cc11d3ca7c929de7bdc0b": {
         "iconUrl": "/usdc-icon.svg",
         "name": "Confidential USD Coin (Mock)",
         "symbol": "cUSDC",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0x956de47eaf74902aecce899fc7fe4ab90bae8dc6": {
         "iconUrl": "/usdt-icon.svg",
         "name": "Confidential Tether USD (Mock)",
         "symbol": "cUSDT",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0x17e95359355100d6f3698e2e73bbcf9b0a750d85": {
         "iconUrl": "/weth-icon.svg",
         "name": "Confidential Wrapped Ether",
         "symbol": "cWETH",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0xd72ca49ef560532a9dfbadf2b597e86a9875ce8c": {
         "iconUrl": "/wbtc-icon.svg",
         "name": "Confidential Wrapped BTC (Mock)",
         "symbol": "cWBTC",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0x61e4e0920dd463b65483a29cd22f8e7820071db0": {
         "iconUrl": "/tgbp-icon.svg",
         "name": "Confidential Tokenised GBP (Mock)",
         "symbol": "ctGBP",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0xec0502f3c981a8f9267205afbb037630e43cc731": {
         "iconUrl": "/logo_soda.png",
         "name": "Confidential Soda (Mock)",
         "symbol": "cSODA",
-        "default": true
+        "default": true,
+        "gasless": true
       }
     },
     "84532": {
@@ -543,43 +550,50 @@
       "0x685f4777d4619081a86eebb9b9c69a24f53eddc9": {
         "iconUrl": "/usdc-icon.svg",
         "name": "Confidential Test USDC",
-        "symbol": "cTUSDC"
+        "symbol": "cTUSDC",
+        "gasless": true
       },
       "0xfdb6a7ef65ce16081e02cecd2bb7223d3c0e5bf2": {
         "iconUrl": "/usdc-icon.svg",
         "name": "Confidential USD Coin (Mock)",
         "symbol": "cUSDC",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0x20a23b97d36f6f0cbb7a530e892fc5d8a645c19a": {
         "iconUrl": "/usdt-icon.svg",
         "name": "Confidential Tether USD (Mock)",
         "symbol": "cUSDT",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0xf6c2a5c3a9993d0639c4fd86f4c89e4c12c5c25e": {
         "iconUrl": "/weth-icon.svg",
         "name": "Confidential Wrapped Ether",
         "symbol": "cWETH",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0x6367d82d3f13242e79c73933382fdce79ec8081e": {
         "iconUrl": "/wbtc-icon.svg",
         "name": "Confidential Wrapped BTC (Mock)",
         "symbol": "cWBTC",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0x731a88f3b78146b0b5e534ad6520ad998eaefcae": {
         "iconUrl": "/tgbp-icon.svg",
         "name": "Confidential Tokenised GBP (Mock)",
         "symbol": "ctGBP",
-        "default": true
+        "default": true,
+        "gasless": true
       },
       "0xad7e4f680557639b7287031b2b257bae9c51f5a1": {
         "iconUrl": "/logo_soda.png",
         "name": "Confidential Soda (Mock)",
         "symbol": "cSODA",
-        "default": true
+        "default": true,
+        "gasless": true
       }
     },
     "50505070": {
