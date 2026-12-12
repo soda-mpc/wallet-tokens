@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-10T00:00:00Z",
+  "lastUpdated": "2026-12-12T00:00:00Z",
   "tokenIcons": {
     "1": {
       "0x48488bf61dc34f848546c698b10d5954334db70e": {
@@ -8,105 +8,105 @@
         "name": "Test USDC",
         "category": "stablecoin",
         "decimals": 18,
-        "iconUrl": "https://cryptologos.cc/logos/usd-coin-usdc-logo.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "description": "Test USDC stablecoin for Ethereum mainnet",
         "mintable": true,
         "coingeckoId": null,
         "website": "https://sodalabs.net"
       },
       "0x282340315eEbd60EeB49afa09b46b4CD81989E44": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0x7bca72959d58a9632929d69e6cebeb07d70d7049": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0xe6b4befe76d6743dd6028569a5ced4facd76cd07": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0xc225bf1b65df66ab03b4017ad9affb5370402d17": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "USD Coin",
         "symbol": "USDC",
         "coingeckoId": "usd-coin"
       },
       "0xb02dea890f380c220b2a31215d2a2a7697962ed5": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private USD Coin",
         "symbol": "pUSDC"
       },
       "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Wrapped Ether",
         "symbol": "WETH",
         "coingeckoId": "weth"
       },
       "0xc9cdc42bf74fc10969f3408b9668e34ccfe88c5e": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Private Wrapped Ether",
         "symbol": "pWETH"
       },
       "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Wrapped BTC",
         "symbol": "WBTC",
         "coingeckoId": "wrapped-bitcoin"
       },
       "0x62d387bf97f67f59c6a24dac8812da8b9e67a1e9": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Private Wrapped BTC",
         "symbol": "pWBTC"
       },
       "0x27f6c8289550fce67f6b50bed1f519966afe5287": {
-        "iconUrl": "/tgbp-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/tgbp.svg",
         "name": "Tokenised GBP",
         "symbol": "tGBP",
         "coingeckoId": "tokenised-gbp"
       },
       "0x2d5d2e6d86374ef1ef17d3c41def0501f4453e4f": {
-        "iconUrl": "/tgbp-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/tgbp.svg",
         "name": "Private Tokenised GBP",
         "symbol": "ptGBP"
       },
       "0x9f881413e0c37b5ed4a52d0a0ac8cd87c9bfcee9": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Confidential USD Coin",
         "symbol": "cUSDC",
         "default": true,
         "gasless": true
       },
       "0xdac17f958d2ee523a2206206994597c13d831ec7": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Tether USD",
         "symbol": "USDT",
         "coingeckoId": "tether"
       },
       "0x5aba4b28c7cf1caa225369f75370474201f03d31": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Confidential Tether USD",
         "symbol": "cUSDT",
         "default": true,
         "gasless": true
       },
       "0x8cd3d0d41df98ebac6d17230688e22a89251790b": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Confidential Wrapped Ether",
         "symbol": "cWETH",
         "default": true,
         "gasless": true
       },
       "0x3933c96a00418f34b70e1af1ea334db30b5bda7c": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Confidential Wrapped BTC",
         "symbol": "cWBTC",
         "default": true,
@@ -119,79 +119,79 @@
         "name": "Test USDC",
         "category": "stablecoin",
         "decimals": 18,
-        "iconUrl": "https://cryptologos.cc/logos/usd-coin-usdc-logo.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "description": "Test USDC stablecoin for Polygon mainnet",
         "mintable": true,
         "coingeckoId": null,
         "website": "https://sodalabs.net"
       },
       "0x0601ef21219d306faf46dd16a17c947cea324fbd": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0x7bca72959d58a9632929d69e6cebeb07d70d7049": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0xee6cc4e170d26a88b6deebd2ea3139aafdea24eb": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0xf10a1a7102bc1ff28a1b58121cf87e72c1ce4238": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "USD Coin",
         "symbol": "USDC",
         "coingeckoId": "usd-coin"
       },
       "0xa858d85c7ca9e79c80d988aa5a69abb1502ca4d4": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Confidential USD Coin",
         "symbol": "cUSDC",
         "default": true,
         "gasless": true
       },
       "0xc2132d05d31c914a87c6611c10748aeb04b58e8f": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Tether USD",
         "symbol": "USDT",
         "coingeckoId": "tether"
       },
       "0x70906b1f33d2d8aa07210f5cc1b8f560ea1c491c": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Confidential Tether USD",
         "symbol": "cUSDT",
         "default": true,
         "gasless": true
       },
       "0x7ceb23fd6bc0add59e62ac25578270cff1b9f619": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Wrapped Ether",
         "symbol": "WETH",
         "coingeckoId": "weth"
       },
       "0x4c354929f0aca4981f93cebee9d904932f02649c": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Confidential Wrapped Ether",
         "symbol": "cWETH",
         "default": true,
         "gasless": true
       },
       "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Wrapped BTC",
         "symbol": "WBTC",
         "coingeckoId": "wrapped-bitcoin"
       },
       "0xf0b2326b14106754458e5ebd5ccbb2a51274da7a": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Confidential Wrapped BTC",
         "symbol": "cWBTC",
         "default": true,
@@ -204,120 +204,120 @@
         "name": "Test USDC",
         "category": "stablecoin",
         "decimals": 18,
-        "iconUrl": "https://cryptologos.cc/logos/usd-coin-usdc-logo.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "description": "Test USDC stablecoin for Sepolia testnet",
         "mintable": true,
         "coingeckoId": null,
         "website": "https://sodalabs.net"
       },
       "0xcfc257d3a4bd23c8a7fef04fe5f05f5cbd6db989": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0xefc63a30d67ebe549587997de9f48c050255f80d": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0x2c480c45aaca3e6c7523b85280a3c46f74113427": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0x828231c33515880996ae0b19fd4016c094606b4e": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0x2e4b554a7fe6e2da0841dc451ebd0eac41e1e565": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0x557a00b02238a8aa4c697e55669b2b1cd90996ce": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0x3e1e997869d24221726e659d6d30f21aecc061aa": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0xdcaf055b22b31614d3a59cb4da2661be0eb2cc04": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0xddc5c96c1c2dd3cb8d9aeba01fd2213c1331ae70": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "USD Coin (Mock)",
         "symbol": "USDC",
         "coingeckoId": "usd-coin"
       },
       "0x0b0ca5e6845fda8a7757335b89dec5bd00f4f18d": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private USD Coin (Mock)",
         "symbol": "pUSDC",
         "default": true
       },
       "0x3ad87ae02379106bed6ce13b8c268bf9bf2b402d": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Tether USD (Mock)",
         "symbol": "USDT",
         "coingeckoId": "tether"
       },
       "0xdfad91867616aeaf302091f4a22b5a0fed49bc2a": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Private Tether USD (Mock)",
         "symbol": "pUSDT",
         "default": true
       },
       "0xdd284152d9840541c8061867f0f7d48cbabdf0eb": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Wrapped Ether (Mock)",
         "symbol": "WETH",
         "coingeckoId": "weth"
       },
       "0xd60c7f842d189802bd31bebba2a6e4b75de9a26c": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Private Wrapped Ether (Mock)",
         "symbol": "pWETH",
         "default": true
       },
       "0x761708529c23ad3327052ea0be7ab29385d661df": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Wrapped BTC (Mock)",
         "symbol": "WBTC",
         "coingeckoId": "wrapped-bitcoin"
       },
       "0x508f35158889fbd2246968e2a44153c02794e6cf": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Private Wrapped BTC (Mock)",
         "symbol": "pWBTC",
         "default": true
       },
       "0x0751054d2e374be5ed02a37e6fa65d47c7be3d27": {
-        "iconUrl": "/tgbp-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/tgbp.svg",
         "name": "Tokenised GBP (Mock)",
         "symbol": "tGBP",
         "coingeckoId": "tokenised-gbp"
       },
       "0xe39542069b7e31c8a70c15a5fa4bc063303bbba3": {
-        "iconUrl": "/tgbp-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/tgbp.svg",
         "name": "Private Tokenised GBP (Mock)",
         "symbol": "ptGBP",
         "default": true
       },
       "0x3c5facb43b7c2dc0ec817831ccfd2bd40c0c905d": {
-        "iconUrl": "/logo_soda.png",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/soda.png",
         "name": "Soda (Mock)",
         "symbol": "SODA",
         "usdPrice": 1
       },
       "0x42da9ae8c35e6e4b3ecd54799266b7050742e245": {
-        "iconUrl": "/logo_soda.png",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/soda.png",
         "name": "Private Soda (Mock)",
         "symbol": "pSODA",
         "default": true
@@ -325,34 +325,34 @@
     },
     "84532": {
       "0xac00f90ed73b8a3d8ea4dd3ff9a22d5156a7d60d": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0x4200000000000000000000000000000000000006": {
-        "iconUrl": "/eth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/eth.svg",
         "name": "Ethereum",
         "symbol": "ETH"
       },
       "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "USD Coin",
         "symbol": "USDC"
       },
       "0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Tether USD",
         "symbol": "USDT"
       }
     },
     "323432": {
       "0x0601ef21219d306faf46dd16a17c947cea324fbd": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Test USDT",
         "symbol": "TUSDT"
       },
       "0x4200000000000000000000000000000000000006": {
-        "iconUrl": "/eth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/eth.svg",
         "name": "Ethereum",
         "symbol": "ETH"
       }
@@ -363,125 +363,125 @@
         "name": "Test USDC",
         "category": "stablecoin",
         "decimals": 18,
-        "iconUrl": "https://cryptologos.cc/logos/usd-coin-usdc-logo.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "description": "Test USDC stablecoin for Arbitrum mainnet",
         "mintable": true,
         "coingeckoId": null,
         "website": "https://sodalabs.net"
       },
       "0x82b9ceb1962a9d2e5c3ae0b5c77daa3cd20227d9": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0x894341be568eae3697408c420f1d0acfce6e55f9": {
-        "iconUrl": "/fedz_fusd.png",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/fedz-fusd.png",
         "name": "FEDZ FUSD",
         "symbol": "FUSD"
       },
       "0xd046ef3ffd7dcfbac4e7914c15a7cd4b9eb530e8": {
-        "iconUrl": "/fedz_filz_white.png",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/fedz-filz-white.png",
         "name": "FEDZ FILS",
         "symbol": "FILS"
       },
       "0x0601ef21219d306faf46dd16a17c947cea324fbd": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0xf50c1df10272bf6db3dc1dd9306bea8d6256fe44": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0xebf5a23a5517602e1c5023f166b22bb68887721f": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0xe8244c51a871c760b3389d1137ad057a648c50e3": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0xaf88d065e77c8cc2239327c5edb3a432268e5831": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "USD Coin",
         "symbol": "USDC",
         "coingeckoId": "usd-coin"
       },
       "0x1a320bafc91e2af7d0758681ca606ffc7840dc0a": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private USD Coin",
         "symbol": "pUSDC"
       },
       "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Tether USD",
         "symbol": "USDT",
         "coingeckoId": "tether"
       },
       "0xffeb01af52a5ee017ffc4dfe014f97ee19650b01": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Private Tether USD",
         "symbol": "pUSDT"
       },
       "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Wrapped Ether",
         "symbol": "WETH",
         "coingeckoId": "weth"
       },
       "0x4a35aa3d1ce33240d691a643dbe14cdf70c90023": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Private Wrapped Ether",
         "symbol": "pWETH"
       },
       "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Wrapped BTC",
         "symbol": "WBTC",
         "coingeckoId": "wrapped-bitcoin"
       },
       "0x26cd4a276ac64dfee532f930348924e3a5e3604c": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Private Wrapped BTC",
         "symbol": "pWBTC"
       },
       "0x27f6c8289550fce67f6b50bed1f519966afe5287": {
-        "iconUrl": "/tgbp-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/tgbp.svg",
         "name": "Tokenised GBP",
         "symbol": "tGBP",
         "coingeckoId": "tokenised-gbp"
       },
       "0x39c9979c8c117a483fa1a7c3fdc066b13e62aef9": {
-        "iconUrl": "/tgbp-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/tgbp.svg",
         "name": "Private Tokenised GBP",
         "symbol": "ptGBP"
       },
       "0xfe8a4f5298b78270e82c604c480710b489c2b981": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Confidential USD Coin",
         "symbol": "cUSDC",
         "default": true,
         "gasless": true
       },
       "0xc7a145e2df011777f1764095d048e8d6b2829cbe": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Confidential Tether USD",
         "symbol": "cUSDT",
         "default": true,
         "gasless": true
       },
       "0x526db71b07725dbefbd9b03679ee87d3cde19da3": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Confidential Wrapped Ether",
         "symbol": "cWETH",
         "default": true,
         "gasless": true
       },
       "0x4f74f4715df9ab686ff28e46f74efe843e3e97d7": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Confidential Wrapped BTC",
         "symbol": "cWBTC",
         "default": true,
@@ -490,98 +490,98 @@
     },
     "421614": {
       "0x15df3e9761cec63234c53b8aa576479219d6f789": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0x260de54f6fb225eacfbd83b871a5c5ca3c049610": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0xd61e20e4031da236f9dc3813efacf7308bb62cbe": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0x237e573994b16b0822eb8f11eb72dadb5ed7a543": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0xaecef63695fcf5e9ce912c63711fc4d59e544703": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private ERC 3643",
         "symbol": "PERC3643"
       },
       "0x348c2264d48f784657d1b3fe97b1292b9c628c52": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "USD Coin (Mock)",
         "symbol": "USDC",
         "coingeckoId": "usd-coin"
       },
       "0x0258a68eb99c18731767716a622ce8bfa4258af1": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private USD Coin (Mock)",
         "symbol": "pUSDC",
         "default": true
       },
       "0x7f12c47209c4918f31a0408fb805d5660e42581d": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Tether USD (Mock)",
         "symbol": "USDT",
         "coingeckoId": "tether"
       },
       "0x8e31febe6ecf03989e68a1aac27f5647509f23ae": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Private Tether USD (Mock)",
         "symbol": "pUSDT",
         "default": true
       },
       "0x4174790d8e6d09b72709165d411ee930cb415d5e": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Wrapped Ether (Mock)",
         "symbol": "WETH",
         "coingeckoId": "weth"
       },
       "0xa99219e6c839b1ba86d091666729a7caabb8cb9b": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Private Wrapped Ether (Mock)",
         "symbol": "pWETH",
         "default": true
       },
       "0x14e9c435ac1cb53f478f2a62247fce68a5addbbb": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Wrapped BTC (Mock)",
         "symbol": "WBTC",
         "coingeckoId": "wrapped-bitcoin"
       },
       "0x1fb1c44b502d65081da315a73ebce4824ed117c7": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Private Wrapped BTC (Mock)",
         "symbol": "pWBTC",
         "default": true
       },
       "0x0c173716e558690867d43a04d964ef501cea587e": {
-        "iconUrl": "/tgbp-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/tgbp.svg",
         "name": "Tokenised GBP (Mock)",
         "symbol": "tGBP",
         "coingeckoId": "tokenised-gbp"
       },
       "0xbafc9e6efff69b2f9b9c823f8ba45d2158b1e66d": {
-        "iconUrl": "/tgbp-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/tgbp.svg",
         "name": "Private Tokenised GBP (Mock)",
         "symbol": "ptGBP",
         "default": true
       },
       "0x53be0b1e3a37fc513fe44f59c34fb19273b63409": {
-        "iconUrl": "/logo_soda.png",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/soda.png",
         "name": "Soda (Mock)",
         "symbol": "SODA",
         "usdPrice": 1
       },
       "0xeb8f696801383d8bd43048dd4a8b342273659193": {
-        "iconUrl": "/logo_soda.png",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/soda.png",
         "name": "Private Soda (Mock)",
         "symbol": "pSODA",
         "default": true
@@ -589,87 +589,87 @@
     },
     "50505070": {
       "0xd12b0ccfa15b5c7275f4fbe9ac3806c6ef244f05": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Test USDC",
         "symbol": "TUSDC"
       },
       "0x4a880075de1a3308466277a13509c35c932a7f0a": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Private TUSDC",
         "symbol": "pTUSDC"
       },
       "0x894341be568eae3697408c420f1d0acfce6e55f9": {
-        "iconUrl": "/fedz_fusd.png",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/fedz-fusd.png",
         "name": "FEDZ FUSD",
         "symbol": "FUSD"
       },
       "0xd046ef3ffd7dcfbac4e7914c15a7cd4b9eb530e8": {
-        "iconUrl": "/fedz_filz.png",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/fedz-filz.png",
         "name": "FEDZ FILS",
         "symbol": "FILS"
       }
     },
     "42220": {
       "0xceba9300f2b948710d2653dd7b07f33a8b32118c": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "USD Coin",
         "symbol": "USDC",
         "coingeckoId": "usd-coin"
       },
       "0xfb14fa884acfd53add158de976c75cacd4e416ac": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Confidential USD Coin",
         "symbol": "cUSDC",
         "default": true,
         "gasless": true
       },
       "0x48065fbbe25f71c9282ddf5e1cd6d6a887483d5e": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Tether USD",
         "symbol": "USDT",
         "coingeckoId": "tether"
       },
       "0x58b42c6ec5f51f36c2aa30551bb46f74be347acc": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Confidential Tether USD",
         "symbol": "cUSDT",
         "default": true,
         "gasless": true
       },
       "0xd221812de1bd094f35587ee8e174b07b6167d9af": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Wrapped Ether",
         "symbol": "WETH",
         "coingeckoId": "weth"
       },
       "0xda7defc9c197fbb5f0afa8f02d6d0d43c4d50879": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Confidential Wrapped Ether",
         "symbol": "cWETH",
         "default": true,
         "gasless": true
       },
       "0x8ac2901dd8a1f17a1a4768a6ba4c3751e3995b2d": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Wrapped BTC",
         "symbol": "WBTC",
         "coingeckoId": "wrapped-bitcoin"
       },
       "0x0038db9c57f73fbfd0b7d92c7f3c448561a5a37d": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Confidential Wrapped BTC",
         "symbol": "cWBTC",
         "default": true,
         "gasless": true
       },
       "0x62b8b11039fcfe5ab0c56e502b1c372a3d2a9c7a": {
-        "iconUrl": "/default-token-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/gooddollar.png",
         "name": "GoodDollar",
         "symbol": "G$",
         "coingeckoId": "gooddollar"
       },
       "0x9b58a8555f347e1815ad1baebf7f7b45a27d9bc6": {
-        "iconUrl": "/default-token-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/gooddollar.png",
         "name": "Confidential GoodDollar",
         "symbol": "cG$",
         "default": true,
@@ -678,52 +678,52 @@
     },
     "43114": {
       "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "USD Coin",
         "symbol": "USDC",
         "coingeckoId": "usd-coin"
       },
       "0x82b9ceb1962a9d2e5c3ae0b5c77daa3cd20227d9": {
-        "iconUrl": "/usdc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
         "name": "Confidential USD Coin",
         "symbol": "cUSDC",
         "default": true,
         "gasless": true
       },
       "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Tether USD",
         "symbol": "USDT",
         "coingeckoId": "tether"
       },
       "0xb48a192f6eede2e29fed975f34c1deba94fe9ea6": {
-        "iconUrl": "/usdt-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
         "name": "Confidential Tether USD",
         "symbol": "cUSDT",
         "default": true,
         "gasless": true
       },
       "0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Wrapped Ether",
         "symbol": "WETH",
         "coingeckoId": "weth"
       },
       "0xf239a4ec22ada60a8bbf486db0a1c9642e13d284": {
-        "iconUrl": "/weth-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
         "name": "Confidential Wrapped Ether",
         "symbol": "cWETH",
         "default": true,
         "gasless": true
       },
       "0x50b7545627a5162f82a992c33b87adc75187b218": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Wrapped BTC",
         "symbol": "WBTC",
         "coingeckoId": "wrapped-bitcoin"
       },
       "0xd3b184ca2b611e2dd5c6906b5bb4d96e26861e0a": {
-        "iconUrl": "/wbtc-icon.svg",
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Confidential Wrapped BTC",
         "symbol": "cWBTC",
         "default": true,
@@ -731,5 +731,5 @@
       }
     }
   },
-  "defaultIcon": "/default-token-icon.svg"
+  "defaultIcon": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/default.svg"
 }

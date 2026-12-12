@@ -13,7 +13,10 @@ compilation, not those marks.
 
 Entries live under `tokenIcons.<chainId>.<token address>`:
 
-- `iconUrl`: icon path or URL.
+- `iconUrl`: the token's icon, an https URL. Icons live in this repo's `icons/` folder and are linked as
+  `https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/<file>`, from every branch, so this
+  repo is the one place for token metadata and icons. To add or change an icon, add the file under `icons/`
+  (square, about 256 px; SVG or PNG) on `master` first, then point entries at it.
 - `name`, `symbol`: display overrides; the on-chain values are used when absent.
 - `coingeckoId`: CoinGecko coin id used for USD prices (e.g. `usd-coin`), on the underlying or the private entry.
   Without one, only USD stablecoins are valued (at $1).
@@ -24,3 +27,10 @@ Entries live under `tokenIcons.<chainId>.<token address>`:
 - `gasless`: set `true` on a private (ERC-7984) token to have the wallet's relayer pay the gas of its calls
   (gasless transfers, note pool deposits and spends, unwrap claims). The relayer pays for no other token, so
   setting it is a decision to fund that token's transactions; removing it stops the funding within minutes.
+
+## Icons
+
+`icons/` holds every icon the list uses; `defaultIcon` (`icons/default.svg`) is shown for tokens without an
+entry. Wallets load them straight from GitHub (`raw.githubusercontent.com`, cached for 5 minutes), so a change
+here reaches the wallets without a wallet release.
+
