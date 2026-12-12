@@ -663,13 +663,13 @@
         "gasless": true
       },
       "0x62b8b11039fcfe5ab0c56e502b1c372a3d2a9c7a": {
-        "iconUrl": "/default-token-icon.svg",
+        "iconUrl": "/gooddollar-icon.png",
         "name": "GoodDollar",
         "symbol": "G$",
         "coingeckoId": "gooddollar"
       },
       "0x9b58a8555f347e1815ad1baebf7f7b45a27d9bc6": {
-        "iconUrl": "/default-token-icon.svg",
+        "iconUrl": "/gooddollar-icon.png",
         "name": "Confidential GoodDollar",
         "symbol": "cG$",
         "default": true,
