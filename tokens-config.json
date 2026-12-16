@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-12T00:00:00Z",
+  "lastUpdated": "2026-12-16T00:00:00Z",
   "tokenIcons": {
     "1": {
       "0x48488bf61dc34f848546c698b10d5954334db70e": {
@@ -726,6 +726,47 @@
         "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Confidential Wrapped BTC",
         "symbol": "cWBTC",
+        "default": true,
+        "gasless": true
+      }
+    },
+    "4663": {
+      "0x5fc5360d0400a0fd4f2af552add042d716f1d168": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdg.png",
+        "name": "Global Dollar",
+        "symbol": "USDG",
+        "coingeckoId": "global-dollar"
+      },
+      "0x82b9ceb1962a9d2e5c3ae0b5c77daa3cd20227d9": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdg.png",
+        "name": "Confidential Global Dollar",
+        "symbol": "cUSDG",
+        "default": true,
+        "gasless": true
+      },
+      "0x0bd7d308f8e1639fab988df18a8011f41eacad73": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
+        "name": "Wrapped Ether",
+        "symbol": "WETH",
+        "coingeckoId": "weth"
+      },
+      "0xb48a192f6eede2e29fed975f34c1deba94fe9ea6": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
+        "name": "Confidential Wrapped Ether",
+        "symbol": "cWETH",
+        "default": true,
+        "gasless": true
+      },
+      "0xcec185eb182c47d1ba1efc84e6959e18cd620be4": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/cbbtc.png",
+        "name": "Coinbase Wrapped BTC",
+        "symbol": "cbBTC",
+        "coingeckoId": "coinbase-wrapped-btc"
+      },
+      "0xf239a4ec22ada60a8bbf486db0a1c9642e13d284": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/cbbtc.png",
+        "name": "Confidential Coinbase Wrapped BTC",
+        "symbol": "ccbBTC",
         "default": true,
         "gasless": true
       }
