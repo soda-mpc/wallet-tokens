@@ -820,9 +820,7 @@
       "0xd3b184ca2b611e2dd5c6906b5bb4d96e26861e0a": {
         "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
         "name": "Confidential Wrapped BTC",
-        "symbol": "cWBTC",
-        "default": true,
-        "gasless": true
+        "symbol": "cWBTC"
       },
       "0x951857744785e80e2de051c32ee7b25f9c458c42": {
         "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/xdc.png",
