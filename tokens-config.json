@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-16T00:00:00Z",
+  "lastUpdated": "2026-12-28T00:00:00Z",
   "tokenIcons": {
     "1": {
       "0x48488bf61dc34f848546c698b10d5954334db70e": {
@@ -767,6 +767,73 @@
         "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/cbbtc.png",
         "name": "Confidential Coinbase Wrapped BTC",
         "symbol": "ccbBTC",
+        "default": true,
+        "gasless": true
+      }
+    },
+    "50": {
+      "0xfa2958cb79b0491cc627c1557f441ef849ca8eb1": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "coingeckoId": "usd-coin"
+      },
+      "0x82b9ceb1962a9d2e5c3ae0b5c77daa3cd20227d9": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdc.svg",
+        "name": "Confidential USD Coin",
+        "symbol": "cUSDC",
+        "default": true,
+        "gasless": true
+      },
+      "0xcda5b77e2e2268d9e09c874c1b9a4c3f07b37555": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
+        "name": "Tether USD",
+        "symbol": "USDT",
+        "coingeckoId": "tether"
+      },
+      "0xb48a192f6eede2e29fed975f34c1deba94fe9ea6": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/usdt.svg",
+        "name": "Confidential Tether USD",
+        "symbol": "cUSDT",
+        "default": true,
+        "gasless": true
+      },
+      "0xa7348290de5cf01772479c48d50dec791c3fc212": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
+        "name": "Wrapped Ether",
+        "symbol": "WETH",
+        "coingeckoId": "weth"
+      },
+      "0xf239a4ec22ada60a8bbf486db0a1c9642e13d284": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/weth.svg",
+        "name": "Confidential Wrapped Ether",
+        "symbol": "cWETH",
+        "default": true,
+        "gasless": true
+      },
+      "0xa7a612ae95e3464c7ecf90fbaf82bd91f62615ea": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
+        "name": "Wrapped BTC",
+        "symbol": "WBTC",
+        "coingeckoId": "wrapped-bitcoin"
+      },
+      "0xd3b184ca2b611e2dd5c6906b5bb4d96e26861e0a": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/wbtc.png",
+        "name": "Confidential Wrapped BTC",
+        "symbol": "cWBTC",
+        "default": true,
+        "gasless": true
+      },
+      "0x951857744785e80e2de051c32ee7b25f9c458c42": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/xdc.png",
+        "name": "Wrapped XDC",
+        "symbol": "WXDC",
+        "coingeckoId": "xdce-crowd-sale"
+      },
+      "0xaf0ed9f73c0fcff0dd2771b11625098cc28d11b9": {
+        "iconUrl": "https://raw.githubusercontent.com/soda-mpc/wallet-tokens/master/icons/xdc.png",
+        "name": "Confidential Wrapped XDC",
+        "symbol": "cWXDC",
         "default": true,
         "gasless": true
       }
